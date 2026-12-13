@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carnet-maison-energie.github.io/le-blog-pompe-chaleur-5860/sitemap.xml
